@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/standbyClockOverlay"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:clickable="true"
+    android:focusable="true"
+    android:visibility="gone">
+
+    <com.laptop.commandcenter.ui.SevenSegmentClockView
+        android:id="@+id/clockDigitalView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <com.laptop.commandcenter.ui.AnalogClockHudView
+        android:id="@+id/clockAnalogView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tvClockStatusHint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="18dp"
+        android:fontFamily="monospace"
+        android:text="LAPTOP STANDBY · TAP TO RETURN"
+        android:textColor="#475569"
+        android:textSize="11sp" />
+</FrameLayout>

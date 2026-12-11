@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Telemetry</string>
+    <string name="na">N/A</string>
+
+    <string name="nav_overview">Overview</string>
+    <string name="nav_performance">Perf</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_network">Network</string>
+    <string name="nav_system">System</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="status_disconnected">DISCONNECTED</string>
+    <string name="status_connecting">CONNECTING</string>
+    <string name="status_reconnecting">RECONNECTING</string>
+    <string name="status_connected_wifi">LIVE · WI-FI</string>
+    <string name="status_connected_usb">LIVE · USB</string>
+    <string name="status_paused">PAUSED</string>
+
+    <string name="usb_troubleshoot_hint">USB Mode connects to 127.0.0.1 via ADB reverse.\n1. Connect data USB cable &amp; enable USB Debugging.\n2. Run scripts/usb_adb_connect.ps1 (or python main.py --usb) on laptop.\n3. Tap Connect USB below.</string>
+</resources>

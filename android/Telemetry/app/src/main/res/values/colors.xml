@@ -1,0 +1,16 @@
+<resources>
+    <color name="bg_primary">#070A0F</color>
+    <color name="bg_surface">#101622</color>
+    <color name="bg_surface_alt">#161F30</color>
+    <color name="border_subtle">#223047</color>
+
+    <color name="accent_blue">#2979FF</color>
+    <color name="accent_cyan">#00E5FF</color>
+    <color name="accent_green">#00E676</color>
+    <color name="accent_amber">#FFB300</color>
+    <color name="accent_red">#FF5252</color>
+
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_muted">#64748B</color>
+</resources>

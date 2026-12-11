@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Network Ping Card (distinct from game rendering frame time) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_hud_bg"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                style="@style/HudCardLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NETWORK PING LATENCY (ICMP)" />
+
+            <TextView
+                android:id="@+id/tvNetPing"
+                style="@style/HudBigMetric"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="N/A"
+                android:textColor="@color/accent_cyan" />
+
+            <TextView
+                android:id="@+id/tvNetPingTarget"
+                style="@style/HudSubMetric"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="Target: N/A · Separate from Game Frame Time" />
+        </LinearLayout>
+
+        <!-- Throughput Card + Chart -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/card_hud_bg"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                style="@style/HudCardLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="THROUGHPUT · DOWNLOAD (CYAN) / UPLOAD (BLUE)" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tvNetDownload"
+                    style="@style/HudSubMetric"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="DL: N/A"
+                    android:textColor="@color/accent_cyan"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvNetUpload"
+                    style="@style/HudSubMetric"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="UL: N/A"
+                    android:textColor="@color/accent_blue"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tvNetTotalDl"
+                    style="@style/HudSubMetric"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Total DL: N/A" />
+
+                <TextView
+                    android:id="@+id/tvNetTotalUl"
+                    style="@style/HudSubMetric"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Total UL: N/A" />
+            </LinearLayout>
+
+            <com.laptop.commandcenter.ui.TelemetryLineChartView
+                android:id="@+id/chartNetwork"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_marginTop="8dp" />
+        </LinearLayout>
+
+        <!-- Interfaces -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/card_hud_bg"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                style="@style/HudCardLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NETWORK INTERFACES" />
+
+            <LinearLayout
+                android:id="@+id/netInterfacesContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="vertical" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

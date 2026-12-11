@@ -1,0 +1,36 @@
+# Python & virtual environments
+laptop/.venv/
+laptop/logs/
+laptop/config/auth_state.json
+laptop/config/local_config.json
+laptop/vendor/presentmon/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+# Local environment & secrets
+.env
+.env.*
+*.key
+*.pem
+*.p12
+
+# PyInstaller build outputs
+build/
+dist/
+*.spec
+
+# Android / Gradle & signing secrets
+android/Telemetry/.gradle/
+android/Telemetry/build/
+android/Telemetry/app/build/
+android/Telemetry/local.properties
+android/Telemetry/*.jks
+android/Telemetry/*.keystore
+android/Telemetry/keystore.properties
+
+# Local design scratch files
+code.html
+command_center_analog_cluster.html
+stitch_*.zip

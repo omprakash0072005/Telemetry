@@ -1,0 +1,8 @@
+{
+  "server_port": 5050,
+  "discovery_udp_port": 5051,
+  "enable_udp_discovery": true,
+  "auto_usb_reverse": true,
+  "local_only": true,
+  "pairing_pin_ttl_seconds": 300
+}
